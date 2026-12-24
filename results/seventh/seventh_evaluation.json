@@ -1,0 +1,55 @@
+{
+ "E0": true,
+ "E0_values": [
+  0.0446,
+  0.3121,
+  0.201
+ ],
+ "E1_count": 6,
+ "E1_pass": true,
+ "E2a_count": 2,
+ "E2b_line_mae": 0.06085309455607021,
+ "E2b_null_mae": 0.07903575820303295,
+ "E2_pass": false,
+ "E3_c_range": [
+  0.8398056513385275,
+  0.9832178135927436
+ ],
+ "E3_spearman_within_learner": {
+  "logreg": 0.14285714285714288,
+  "mlp": 0.2
+ },
+ "R_informative_datasets": [
+  "eegmat",
+  "fantasia",
+  "gaitndd",
+  "gaitpdb",
+  "mitdb",
+  "ptb"
+ ],
+ "R1_share": 1.0,
+ "R1_pass": true,
+ "R1_all_cells": [
+  20,
+  21
+ ],
+ "R2_share": 0.9523809523809523,
+ "R2_pass": true,
+ "R2_range_TSW_minus_TRW": [
+  -0.0038305992253361287,
+  0.03916810770652979
+ ],
+ "R3_r": 0.995627350722987,
+ "R3_median_abs": 0.003830599225336094,
+ "R3_pass": true,
+ "R4_spearman": 0.6408668730650156,
+ "R4_n": 18,
+ "R4_pass": true,
+ "R5_spearman_net_forest": 0.8077922077922077,
+ "R5_n": 21,
+ "R5_AUROC_gap_scores_record_wise": 0.26281179138322,
+ "R5_10pt_rule_share_gap_below_0.10": {
+  "record": 0.7428571428571429,
+  "subject": 0.3952380952380952
+ }
+}

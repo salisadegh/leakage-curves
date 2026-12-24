@@ -1,0 +1,59 @@
+{
+ "stored": {
+  "dominance": 18,
+  "rank_link": -0.034055727554179564,
+  "auroc": 0.2388888888888889,
+  "rule10": [
+   0.06111111111111111,
+   0.5055555555555555
+  ],
+  "rule20": [
+   0.0,
+   0.25
+  ],
+  "lodo": [
+   0.7025925925925925,
+   {
+    "gaitndd": 0.4716666666666667,
+    "gaitpdb": 0.9186111111111112,
+    "mitdb": 0.7325
+   }
+  ],
+  "H2": [
+   0.8833333333333333,
+   0.0015905004234978686
+  ],
+  "ncells_big": 10,
+  "healthy_rec": 0.96,
+  "healthy_sub": 0.32
+ },
+ "rerun": {
+  "dominance": 18,
+  "rank_link": -0.029927760577915376,
+  "auroc": 0.2376851851851852,
+  "rule10": [
+   0.05555555555555555,
+   0.5222222222222223
+  ],
+  "rule20": [
+   0.0,
+   0.25
+  ],
+  "lodo": [
+   0.7014814814814815,
+   {
+    "gaitndd": 0.4716666666666667,
+    "gaitpdb": 0.9197222222222222,
+    "mitdb": 0.7369444444444444
+   }
+  ],
+  "H2": [
+   0.8833333333333333,
+   0.0015905004234978686
+  ],
+  "ncells_big": 10,
+  "healthy_rec": 0.96,
+  "healthy_sub": 0.32
+ },
+ "note": "First experiment: stored runs (machine 2) against a rerun of code/curvehealth_first.py on machine 1; same code, data and seeds."
+}

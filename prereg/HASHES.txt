@@ -1,0 +1,9 @@
+SHA-256 of the pre-specification files.
+For the first two, the hash and time were logged when the file was written, before the corresponding run.
+
+040f217b244f0da1684abf43a08eb4b7d5dac55baf5702fe1425d227e6d08cb1  PREREG_mitdb.md  logged 2026-12-18T02:35:18Z  (matches the file)
+31796795e5cfc4839524c7747cf295cf8dc5149e33af2387cf1a7603ec77f2c4  PREREG_curvehealth.md  logged 2026-12-18T02:52:17Z  (matches the file)
+0daf639592decd75ef8e580c44a8612e3c7f43c1a08597ae245db7b855ae8356  PREREG_newdata.md  computed 2026-12-18T04:37:44Z from the file as stored; no hash was logged before its run
+51f8ba1e008aa26ede5080677155aa939e4f3084ab5e05fa3eef64a907b21178  PREREG_sixth.md  logged 2026-12-22T23:27:11Z  (before any feature or accuracy of the dataset was computed)
+0c96c5239716a774e7658849e13dbdcd268e969148a7e4c053f08d271ff212a5  PREREG_trainInvariance.md  (logged 2026-12-23T00:41:40Z)
+8b08d33f7e2d28efe73251275f71e9e6bb8b46ba375966c024b863ed4f0e3481  PREREG_seventh_forest.md  logged 2026-12-24T17:15:24Z  (before any EEGMAT feature, reliability or forest accuracy was computed)
