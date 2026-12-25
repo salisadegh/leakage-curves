@@ -1,0 +1,188 @@
+{
+ "data": {
+  "windows_built": 3235,
+  "windows_with_missing_built": 7,
+  "windows_kept": 3234,
+  "windows_with_missing_kept": 6,
+  "subjects_with_missing": [
+   "GaCo13",
+   "GaCo16",
+   "GaPt23"
+  ],
+  "max_abs_difference_from_stored_table": 0.0,
+  "same_labels_and_subjects": true
+ },
+ "summary": {
+  "max_abs_change_record_val": 0.0016286644951140072,
+  "max_abs_change_subject_val": 0.001602564102564208,
+  "max_abs_change_inflation": 0.0005980911406613387,
+  "max_abs_change_gap_record": 0.0009777287750163954,
+  "max_abs_change_gap_subject": 0.00143916540975364,
+  "cells": 9,
+  "gap_ordering_holds_train_medians": 9
+ },
+ "cells": [
+  {
+   "m": "4",
+   "learner": "network",
+   "whole": {
+    "record_val": 0.9098484848484849,
+    "subject_val": 0.6060606060606061,
+    "inflation": 0.30378787878787883,
+    "gap_record": 0.08825757575757574,
+    "gap_subject": 0.39185606060606054
+   },
+   "train": {
+    "record_val": 0.9098484848484849,
+    "subject_val": 0.6060606060606061,
+    "inflation": 0.30378787878787883,
+    "gap_record": 0.08825757575757574,
+    "gap_subject": 0.39185606060606054
+   }
+  },
+  {
+   "m": "4",
+   "learner": "logistic",
+   "whole": {
+    "record_val": 0.7401515151515152,
+    "subject_val": 0.6818181818181818,
+    "inflation": 0.05833333333333346,
+    "gap_record": 0.017613636363636387,
+    "gap_subject": 0.08333333333333333
+   },
+   "train": {
+    "record_val": 0.7401515151515152,
+    "subject_val": 0.6818181818181818,
+    "inflation": 0.05833333333333346,
+    "gap_record": 0.017613636363636387,
+    "gap_subject": 0.08333333333333333
+   }
+  },
+  {
+   "m": "4",
+   "learner": "forest",
+   "whole": {
+    "record_val": 0.8689393939393939,
+    "subject_val": 0.6636363636363637,
+    "inflation": 0.2053030303030302,
+    "gap_record": 0.10871212121212119,
+    "gap_subject": 0.31571969696969693
+   },
+   "train": {
+    "record_val": 0.8689393939393939,
+    "subject_val": 0.6636363636363637,
+    "inflation": 0.2053030303030302,
+    "gap_record": 0.10871212121212119,
+    "gap_subject": 0.31571969696969693
+   }
+  },
+  {
+   "m": "12",
+   "learner": "network",
+   "whole": {
+    "record_val": 0.9840390879478826,
+    "subject_val": 0.5522435897435897,
+    "inflation": 0.43179549820429297,
+    "gap_record": 0.015309976332019627,
+    "gap_subject": 0.44767471091000494
+   },
+   "train": {
+    "record_val": 0.9833876221498372,
+    "subject_val": 0.5519230769230768,
+    "inflation": 0.43146454522676037,
+    "gap_record": 0.01588007516505302,
+    "gap_subject": 0.4479952237305179
+   }
+  },
+  {
+   "m": "12",
+   "learner": "logistic",
+   "whole": {
+    "record_val": 0.7566775244299675,
+    "subject_val": 0.628525641025641,
+    "inflation": 0.12815188340432648,
+    "gap_record": 0.007765111859698959,
+    "gap_subject": 0.1496606334841629
+   },
+   "train": {
+    "record_val": 0.7566775244299675,
+    "subject_val": 0.628525641025641,
+    "inflation": 0.12815188340432648,
+    "gap_record": 0.007521010964662356,
+    "gap_subject": 0.14949723479135243
+   }
+  },
+  {
+   "m": "12",
+   "learner": "forest",
+   "whole": {
+    "record_val": 0.9335504885993485,
+    "subject_val": 0.6394230769230769,
+    "inflation": 0.29412741167627166,
+    "gap_record": 0.036181000416111234,
+    "gap_subject": 0.3367207139265963
+   },
+   "train": {
+    "record_val": 0.9351791530944625,
+    "subject_val": 0.6410256410256411,
+    "inflation": 0.29415351206882145,
+    "gap_record": 0.03520327164109484,
+    "gap_subject": 0.33528154851684266
+   }
+  },
+  {
+   "m": "all",
+   "learner": "network",
+   "whole": {
+    "record_val": 0.9817619783616692,
+    "subject_val": 0.5676068812873071,
+    "inflation": 0.41415509707436216,
+    "gap_record": 0.012362490134658543,
+    "gap_subject": 0.4282770306679876
+   },
+   "train": {
+    "record_val": 0.9817619783616692,
+    "subject_val": 0.5670087901466457,
+    "inflation": 0.4147531882150235,
+    "gap_record": 0.012362490134658543,
+    "gap_subject": 0.42887512180864895
+   }
+  },
+  {
+   "m": "all",
+   "learner": "logistic",
+   "whole": {
+    "record_val": 0.7851622874806801,
+    "subject_val": 0.6442893088433118,
+    "inflation": 0.14087297863736825,
+    "gap_record": 0.0026227917616855946,
+    "gap_subject": 0.14677712454290598
+   },
+   "train": {
+    "record_val": 0.7851622874806801,
+    "subject_val": 0.6442893088433118,
+    "inflation": 0.14087297863736825,
+    "gap_record": 0.0025841369491614308,
+    "gap_subject": 0.1467384398233702
+   }
+  },
+  {
+   "m": "all",
+   "learner": "forest",
+   "whole": {
+    "record_val": 0.8904173106646057,
+    "subject_val": 0.6462836759269861,
+    "inflation": 0.24413363473761962,
+    "gap_record": 0.035133520413863376,
+    "gap_subject": 0.29850314792119736
+   },
+   "train": {
+    "record_val": 0.8904173106646057,
+    "subject_val": 0.6461323899965776,
+    "inflation": 0.2442849206680281,
+    "gap_record": 0.035133520413863376,
+    "gap_subject": 0.29888762467943325
+   }
+  }
+ ]
+}

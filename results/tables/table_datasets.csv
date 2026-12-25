@@ -1,0 +1,8 @@
+dataset,subjects,records,per_subject_min,per_subject_median,per_subject_max,features,share_label1_records,majority_rate_records,subjects_all_label1,subjects_all_label0,subjects_mixed_label
+gaitpdb,165,3234,4,12.0,111,25,0.6929,0.6929,93,72,0
+gaitndd,64,3009,24,48.5,62,14,0.7308,0.7308,48,16,0
+MIT-BIH,44,1760,40,40.0,40,48,0.2869,0.7131,0,11,33
+Fantasia,40,4729,104,120.0,122,11,0.4967,0.5033,20,20,0
+NSR vs CHF,83,22875,202,282.0,290,11,0.3336,0.6664,29,54,0
+PTB,200,10093,6,46.0,167,10,0.8131,0.8131,148,52,0
+EEGMAT,36,1707,28,48.0,49,15,0.7194,0.7194,26,10,0

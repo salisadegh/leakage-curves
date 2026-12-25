@@ -1,0 +1,54 @@
+{
+ "note": "share of steps on which the training loss increased; network, all records per subject, mean over 10 seeds",
+ "rows": [
+  {
+   "dataset": "gaitpdb",
+   "record_lr1.0": 0.06622073578595317,
+   "record_lr0.3": 0.0,
+   "subject_lr1.0": 0.05150501672240802,
+   "subject_lr0.3": 0.0
+  },
+  {
+   "dataset": "gaitndd",
+   "record_lr1.0": 0.0,
+   "record_lr0.3": 0.0,
+   "subject_lr1.0": 0.01605351170568562,
+   "subject_lr0.3": 0.0
+  },
+  {
+   "dataset": "mitdb",
+   "record_lr1.0": 0.03444816053511705,
+   "record_lr0.3": 0.0,
+   "subject_lr1.0": 0.01939799331103679,
+   "subject_lr0.3": 0.0
+  },
+  {
+   "dataset": "fantasia",
+   "record_lr1.0": 0.0,
+   "record_lr0.3": 0.0,
+   "subject_lr1.0": 0.037123745819397994,
+   "subject_lr0.3": 0.0
+  },
+  {
+   "dataset": "nsrchf",
+   "record_lr1.0": 0.32341137123745817,
+   "record_lr0.3": 0.0,
+   "subject_lr1.0": 0.3193979933110368,
+   "subject_lr0.3": 0.0
+  },
+  {
+   "dataset": "ptb",
+   "record_lr1.0": 0.0,
+   "record_lr0.3": 0.0,
+   "subject_lr1.0": 0.0,
+   "subject_lr0.3": 0.0
+  },
+  {
+   "dataset": "eegmat",
+   "record_lr1.0": 0.45618729096989974,
+   "record_lr0.3": 0.0,
+   "subject_lr1.0": 0.342809364548495,
+   "subject_lr0.3": 0.0
+  }
+ ]
+}

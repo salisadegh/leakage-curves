@@ -1,0 +1,265 @@
+{
+ "C0_max_abs_difference_from_stored_cells": {
+  "first_three": {
+   "infl": 0.003771,
+   "rgap": 0.0068487804878048925,
+   "sgap": 0.010143470588235295
+  },
+  "fantasia_nsrchf": {
+   "infl": 3.9574883548693096e-07,
+   "rgap": 3.333333333259327e-07,
+   "sgap": 5.000000000005e-07
+  },
+  "ptb": {
+   "infl": 0.0,
+   "rgap": 0.0,
+   "sgap": 0.0
+  },
+  "eegmat": {
+   "infl": 1.6653345369377348e-16,
+   "rgap": 0.0,
+   "sgap": 0.0
+  }
+ },
+ "C0_ptb_eegmat_reproduced_to_1e-9": true,
+ "network": {
+  "L1_cells": [
+   20,
+   21
+  ],
+  "L1_share": 0.9523809523809523,
+  "L1_pass": true,
+  "L1_exceptions": [
+   "nsrchf_m4"
+  ],
+  "L2_r": 0.9997064906238247,
+  "L2_pass": true,
+  "L2_median_abs_difference": 0.011937423075764897,
+  "L2_train_loss_diff_range_sub_minus_rec": [
+   -0.04171888140474278,
+   0.018953869530863032
+  ],
+  "loss_inflation_range": [
+   -0.04724321073173421,
+   1.5230567486808348
+  ],
+  "informative_cells": [
+   "gaitpdb_m12",
+   "gaitpdb_m4",
+   "gaitpdb_mall",
+   "gaitndd_mall",
+   "mitdb_m12",
+   "mitdb_mall",
+   "fantasia_m12",
+   "fantasia_mall",
+   "ptb_m12",
+   "ptb_m4",
+   "eegmat_m12",
+   "eegmat_mall"
+  ],
+  "L3a_share_rise_record": 0.16666666666666666,
+  "L3a_share_rise_subject": 0.875,
+  "L3a_pass": true,
+  "L3b_cells": [
+   12,
+   12
+  ],
+  "L3b_pass": true,
+  "L3_pass": true,
+  "L3_mean_rise_record": 0.006544454683834403,
+  "L3_mean_rise_subject": 0.3461911823813686,
+  "L8_mean_step_min_val_loss": {
+   "record": 259.375,
+   "subject": 78.54166666666667
+  },
+  "L8_share_min_at_last_checkpoint": {
+   "record": 0.6833333333333333,
+   "subject": 0.06666666666666667
+  },
+  "L4_auroc_loss_gap": 0.22854875283446713,
+  "L4_pass": true
+ },
+ "logistic": {
+  "L1_cells": [
+   18,
+   21
+  ],
+  "L1_share": 0.8571428571428571,
+  "L1_pass": true,
+  "L1_exceptions": [
+   "fantasia_m4",
+   "nsrchf_m4",
+   "ptb_m12"
+  ],
+  "L2_r": 0.9989909394466382,
+  "L2_pass": true,
+  "L2_median_abs_difference": 0.0078069291405594154,
+  "L2_train_loss_diff_range_sub_minus_rec": [
+   -0.04759105075279135,
+   0.014800594306996095
+  ],
+  "loss_inflation_range": [
+   -0.047230942034011514,
+   0.48638654870821596
+  ],
+  "informative_cells": [
+   "gaitpdb_m12",
+   "gaitpdb_m4",
+   "gaitpdb_mall",
+   "mitdb_m12",
+   "eegmat_m12",
+   "eegmat_m4",
+   "eegmat_mall"
+  ],
+  "L3a_share_rise_record": 0.17142857142857143,
+  "L3a_share_rise_subject": 0.5428571428571428,
+  "L3a_pass": true,
+  "L3b_cells": [
+   7,
+   7
+  ],
+  "L3b_pass": true,
+  "L3_pass": true,
+  "L3_mean_rise_record": 0.011125971586175943,
+  "L3_mean_rise_subject": 0.06281394470688433,
+  "L8_mean_step_min_val_loss": {
+   "record": 193.92857142857142,
+   "subject": 125.0
+  },
+  "L8_share_min_at_last_checkpoint": {
+   "record": 0.44285714285714284,
+   "subject": 0.2857142857142857
+  },
+  "L4_auroc_loss_gap": 0.36403628117913833,
+  "L4_pass": true
+ },
+ "L6_classifier_accuracy_features": {
+  "pooled": 0.7076133786848072,
+  "per_dataset": {
+   "gaitpdb": 0.9283333333333333,
+   "gaitndd": 0.6022222222222222,
+   "mitdb": 0.7483333333333333,
+   "fantasia": 0.6663888888888889,
+   "nsrchf": 0.5733333333333334,
+   "ptb": 0.7586111111111111,
+   "eegmat": 0.7961111111111111
+  }
+ },
+ "L6_classifier_accuracy_and_loss_features": {
+  "pooled": 0.713327664399093,
+  "per_dataset": {
+   "gaitpdb": 0.9402777777777778,
+   "gaitndd": 0.6188888888888889,
+   "mitdb": 0.7444444444444445,
+   "fantasia": 0.6683333333333333,
+   "nsrchf": 0.59,
+   "ptb": 0.7430555555555556,
+   "eegmat": 0.7988888888888889
+  }
+ },
+ "L7_balanced_accuracy_dominance": [
+  37,
+  42
+ ],
+ "L7_exceptions": [
+  "fantasia_m4_logreg",
+  "nsrchf_m4_mlp",
+  "nsrchf_m4_logreg",
+  "ptb_m4_logreg",
+  "ptb_mall_logreg"
+ ],
+ "L7_balanced_inflation_range": [
+  -0.021612802717584367,
+  0.4571260184429774
+ ],
+ "P_pooled_accuracy_gap": {
+  "auroc_gap": 0.3004138321995465,
+  "flag10_record": 0.11666666666666667,
+  "flag10_subject": 0.44285714285714284,
+  "flag20_record": 0.023809523809523808,
+  "flag20_subject": 0.20476190476190476,
+  "pass10_record_infl_ge_0.05": 0.9105263157894737,
+  "pass10_subject_infl_ge_0.05": 0.3473684210526316,
+  "n_runs": 840,
+  "cells_infl_ge_0.05": 19,
+  "bootstrap_datasets_95pct": {
+   "auroc_gap": [
+    0.19558368764172337,
+    0.38785430839002266,
+    4000
+   ],
+   "flag10_record": [
+    0.04523809523809524,
+    0.20952380952380953,
+    4000
+   ],
+   "flag10_subject": [
+    0.26666666666666666,
+    0.6261904761904762,
+    4000
+   ],
+   "flag20_record": [
+    0.0,
+    0.06666666666666667,
+    4000
+   ],
+   "flag20_subject": [
+    0.03571428571428571,
+    0.37863095238095257,
+    4000
+   ],
+   "pass10_record_infl_ge_0.05": [
+    0.8260597826086956,
+    0.9923076923076923,
+    4000
+   ],
+   "pass10_subject_infl_ge_0.05": [
+    0.240625,
+    0.5625284090909092,
+    4000
+   ]
+  },
+  "dataset_mean_gap_record_subject": {
+   "gaitpdb": [
+    0.02398859703487914,
+    0.2745964822574092
+   ],
+   "gaitndd": [
+    0.009442115571421892,
+    0.04020610867002188
+   ],
+   "mitdb": [
+    0.04072545901530156,
+    0.09308201058201059
+   ],
+   "fantasia": [
+    0.031621763424313776,
+    0.07291250856403268
+   ],
+   "nsrchf": [
+    0.03774696927171688,
+    0.042082219272056166
+   ],
+   "ptb": [
+    0.015427681220145595,
+    0.05074124933042015
+   ],
+   "eegmat": [
+    0.07735546881996222,
+    0.23818871546674572
+   ]
+  },
+  "datasets_record_gap_smaller": [
+   7,
+   7
+  ],
+  "dominance_cells_strict": [
+   39,
+   42
+  ],
+  "dominance_cells_tolerance": [
+   40,
+   42
+  ]
+ }
+}
