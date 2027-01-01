@@ -6,7 +6,7 @@ Downloads gaitpdb 1.0.0 and gaitndd 1.0.0 (https://physionet.org) when missing, 
 Usage: python code/build_gait_features.py [--raw DIR] [--out DIR]
 Defaults: raw files in ~/physionet_raw, tables in results/rebuild/ (the stored tables in .cache_gait_mitdb/ are not touched).
 """
-import argparse, concurrent.futures as cf, glob, os, re, time, urllib.request
+import argparse, concurrent.futures as cf, glob, hashlib, os, re, time, urllib.request
 import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -33,13 +33,29 @@ def edges(sig, thr):
     on = sig > thr
     return np.where(~on[:-1] & on[1:])[0] + 1
 
+# gaitpdb 1.0.0 contains byte-identical recordings. Recordings stored under two identifiers are removed from both
+# (JuCo26_01 = JuPt01_01, one labelled control and one Parkinson's disease; GaPt17_02 = GaPt18_01); of the pair
+# stored twice under one identifier (JuPt29_02 = JuPt29_03) the first copy is kept.
+EXCLUDE_PDB = {"JuCo26_01.txt", "JuPt01_01.txt", "GaPt17_02.txt", "GaPt18_01.txt", "JuPt29_03.txt"}
+
+def check_unique(raw):
+    """Stop if two retained gaitpdb recordings have identical content."""
+    seen = {}
+    for f in sorted(glob.glob(os.path.join(raw, "gaitpdb", "*.txt"))):
+        name = os.path.basename(f)
+        if name in EXCLUDE_PDB or not re.match(r"^(Ga|Ju|Si)(Co|Pt)\d+_\d+\.txt$", name): continue
+        h = hashlib.sha256(open(f, "rb").read()).hexdigest()
+        assert h not in seen, f"identical recordings: {seen.get(h)} and {name}"
+        seen[h] = name
+    return len(seen)
+
 def build_pdb(raw, out):
     X, y, subj, grp = [], [], [], []
     pat = re.compile(r"^(Ga|Ju|Si)(Co|Pt)(\d+)_(\d+)\.txt$")
     W = 1000
     for f in sorted(glob.glob(os.path.join(raw, "gaitpdb", "*.txt"))):
         m = pat.match(os.path.basename(f))
-        if not m: continue
+        if not m or os.path.basename(f) in EXCLUDE_PDB: continue
         A = np.loadtxt(f)
         if A.ndim != 2 or A.shape[1] != 19 or len(A) < W: continue
         sid = m.group(1) + m.group(2) + m.group(3)
@@ -81,4 +97,5 @@ if __name__ == "__main__":
     ap.add_argument("--out", default=os.path.join(ROOT, "results", "rebuild"))
     a = ap.parse_args(); os.makedirs(a.out, exist_ok=True)
     download(a.raw)                      # skips files already present, so an interrupted run can be repeated
+    print("distinct gaitpdb recordings retained:", check_unique(a.raw))
     build_pdb(a.raw, a.out); build_ndd(a.raw, a.out)

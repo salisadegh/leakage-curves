@@ -1,0 +1,56 @@
+gaitpdb 4 infl=0.2950 rgap=0.0580 sgap=0.3530 t=7s
+gaitpdb 12 infl=0.4279 rgap=0.0166 sgap=0.4449 t=25s
+gaitpdb all infl=0.4199 rgap=0.0124 sgap=0.4338 t=63s
+gaitndd 4 infl=0.0198 rgap=0.0735 sgap=0.0992 t=66s
+gaitndd 12 infl=0.0383 rgap=-0.0053 sgap=0.0434 t=72s
+gaitndd all infl=0.0475 rgap=-0.0038 sgap=0.0599 t=102s
+mitdb 4 infl=0.0619 rgap=0.0853 sgap=0.1472 t=104s
+mitdb 12 infl=0.0907 rgap=0.0408 sgap=0.1315 t=110s
+mitdb all infl=0.0865 rgap=0.0192 sgap=0.1068 t=131s
+fantasia 4 infl=0.0563 rgap=0.0820 sgap=0.1445 t=132s
+fantasia 12 infl=0.0719 rgap=0.0417 sgap=0.1221 t=137s
+fantasia all infl=0.0547 rgap=0.0085 sgap=0.0664 t=193s
+nsrchf 4 infl=-0.0523 rgap=0.1667 sgap=0.1087 t=196s
+nsrchf 12 infl=0.0186 rgap=0.0343 sgap=0.0531 t=204s
+nsrchf all infl=0.0316 rgap=0.0028 sgap=0.0383 t=540s
+ptb 4 infl=0.0556 rgap=0.0433 sgap=0.1034 t=547s
+ptb 12 infl=0.0800 rgap=0.0136 sgap=0.1048 t=567s
+ptb all infl=0.0406 rgap=0.0064 sgap=0.0521 t=692s
+eegmat 4 infl=0.0453 rgap=0.2172 sgap=0.2625 t=694s
+eegmat 12 infl=0.3127 rgap=0.1329 sgap=0.4478 t=698s
+eegmat all infl=0.2594 rgap=0.0440 sgap=0.3123 t=713s
+{
+ "learning_rate": 0.3,
+ "steps": 1000,
+ "n_cells": 21,
+ "n_runs": 420,
+ "ordering_strict": 20,
+ "ordering_tolerance": 20,
+ "ordering_exceptions": [
+  "nsrchf_m4 infl=-0.052"
+ ],
+ "loss_gap_ordering": 20,
+ "inflation_range": [
+  -0.05227272727272725,
+  0.427933684122609
+ ],
+ "cells_inflation_ge_0p05": 13,
+ "training_term_range": [
+  -0.005761562998405134,
+  0.016191166226968923
+ ],
+ "training_term_within_0p03": 21,
+ "r_gap_difference_inflation": 0.9993356225530443,
+ "r_inflation_with_main_setting": 0.9916090941568252,
+ "max_abs_change_inflation": 0.05834013258691639,
+ "mean_abs_change_inflation": 0.010032309960768485,
+ "auroc_gap_record_runs": 0.2303061224489796,
+ "flag10_record": 0.19047619047619047,
+ "flag10_subject": 0.6,
+ "rise_share_record_informative": 0.21538461538461537,
+ "rise_share_subject_informative": 0.8999999999999999,
+ "eegmat_all_subject_mean_abs_change_between_checkpoints": {
+  "main_setting": 0.10489929289655926,
+  "this_setting": 0.004599610647749063
+ }
+}

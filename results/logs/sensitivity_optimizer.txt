@@ -1,0 +1,77 @@
+gaitpdb 4 infl=0.2890 rgap=0.0557 sgap=0.3447 t=7s
+gaitpdb 12 infl=0.3976 rgap=0.0121 sgap=0.4096 t=23s
+gaitpdb all infl=0.3977 rgap=0.0069 sgap=0.4046 t=54s
+gaitndd 4 infl=0.0373 rgap=0.0944 sgap=0.1373 t=58s
+gaitndd 12 infl=0.1180 rgap=0.0251 sgap=0.1493 t=66s
+gaitndd all infl=0.0898 rgap=0.0345 sgap=0.1286 t=92s
+mitdb 4 infl=0.0289 rgap=0.0794 sgap=0.1083 t=96s
+mitdb 12 infl=0.0730 rgap=0.0243 sgap=0.0972 t=103s
+mitdb all infl=0.0736 rgap=0.0148 sgap=0.0883 t=122s
+fantasia 4 infl=0.0125 rgap=0.1016 sgap=0.1195 t=125s
+fantasia 12 infl=0.0833 rgap=0.0714 sgap=0.1576 t=130s
+fantasia all infl=0.0812 rgap=0.0288 sgap=0.1117 t=172s
+nsrchf 4 infl=-0.0331 rgap=0.1742 sgap=0.1291 t=176s
+nsrchf 12 infl=0.0219 rgap=0.0877 sgap=0.1115 t=187s
+nsrchf all infl=0.0697 rgap=0.0263 sgap=0.1029 t=426s
+ptb 4 infl=0.0694 rgap=0.0662 sgap=0.1369 t=434s
+ptb 12 infl=0.1114 rgap=0.0332 sgap=0.1491 t=454s
+ptb all infl=0.1046 rgap=0.0132 sgap=0.1160 t=541s
+eegmat 4 infl=0.1040 rgap=0.2233 sgap=0.3281 t=544s
+eegmat 12 infl=0.2649 rgap=0.1267 sgap=0.3917 t=549s
+eegmat all infl=0.2688 rgap=0.0622 sgap=0.3309 t=566s
+{
+ "epochs": 100,
+ "hidden_layers": [
+  128,
+  64
+ ],
+ "learning_rate": 0.001,
+ "batch_size": 64,
+ "l2_penalty": 0.0001,
+ "n_cells": 21,
+ "n_runs": 420,
+ "ordering_strict": 20,
+ "ordering_tolerance": 20,
+ "ordering_exceptions": [
+  "nsrchf_m4 infl=-0.033"
+ ],
+ "loss_gap_ordering": 20,
+ "inflation_range": [
+  -0.03306589999999987,
+  0.3977407999999999
+ ],
+ "cells_inflation_ge_0p05": 16,
+ "cells_inflation_positive": 20,
+ "training_accuracy_final_range": {
+  "record": [
+   0.8982460000000001,
+   1.0
+  ],
+  "subject": [
+   0.9051463,
+   1.0
+  ]
+ },
+ "training_term_range": [
+  -0.012121200000000165,
+  0.006900299999999859
+ ],
+ "training_term_mean_abs": 0.0026370047619047863,
+ "training_term_within_0p03": 21,
+ "r_gap_difference_inflation": 0.9994698749629525,
+ "median_abs_gap_difference_minus_inflation": 0.001642199999999927,
+ "r_inflation_with_main_setting": 0.9559178114110126,
+ "max_abs_change_inflation": 0.09473839999999989,
+ "mean_abs_change_inflation": 0.031951985714285695,
+ "mean_change_inflation": 0.010354099999999982,
+ "auroc_gap_record_runs": 0.171281179138322,
+ "flag10_record": 0.21428571428571427,
+ "flag10_subject": 0.719047619047619,
+ "flag20_record": 0.04285714285714286,
+ "flag20_subject": 0.35714285714285715,
+ "mean_gap_record": 0.06485447619047618,
+ "mean_gap_subject": 0.19299219047619048,
+ "rise_share_record_informative": 0.53125,
+ "rise_share_subject_informative": 0.99375,
+ "seconds": 566
+}

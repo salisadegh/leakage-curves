@@ -1,0 +1,3 @@
+code/evaluate_all.py:165: RuntimeWarning: divide by zero encountered in scalar divide
+  hs = lambda c: (c["sgap"] - c["rgap"]) / c["sgap"]
+written: results/review/evaluate_all.json

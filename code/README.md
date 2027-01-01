@@ -31,7 +31,7 @@ The rebuilt gait and MIT-BIH tables are identical to the stored ones (maximum ab
 - `make_figures.py`: Figures 1 to 3 and Figure S1 in `results/figures/` (600 dpi).
 
 ## Sensitivity analyses (exploratory; no criteria were set in advance)
-- `sensitivity_mitdb_same_patient.py`: MIT-BIH records 201 and 202 (one patient); the record of the same patient is removed from training when the other is in validation.
+- `sensitivity_mitdb_record_grouping.py`: MIT-BIH grouped by record instead of by patient (records 201 and 202 as two units; not leak-free), for comparison with the main analysis.
 - `check_training_stability.py`: share of steps on which the full-batch training loss increased, at learning rates of 1.0 and 0.3.
 - `sensitivity_learning_rate.py`: the 21 network cells at a learning rate of 0.3 for 1,000 steps.
 - `sensitivity_optimizer.py`: the 21 network cells with a second recipe (two hidden layers of 128 and 64 rectified linear units, Adam, mini-batches of 64, 100 epochs, scikit-learn); about 10 minutes. Writes `results/sensitivity/optimizer.json` and the curves of every run in `optimizer_runs.json`.
@@ -40,7 +40,7 @@ The rebuilt gait and MIT-BIH tables are identical to the stored ones (maximum ab
 ## Pre-specification files
 `prereg/` holds `PREREG_mitdb.md` (A1), `PREREG_curvehealth.md` (A2), `PREREG_newdata.md` (A3), `PREREG_sixth.md` (A4), `PREREG_trainInvariance.md` (A5), `PREREG_seventh_forest.md` (A6) and `PREREG_losscurves.md` (A7). `prereg/HASHES.txt` gives each file's SHA-256 and the time it was logged; for `PREREG_newdata.md` the hash was computed after its run.
 
-## Note on one stored value
-`results/newdata/newdata_criteria.json` is kept as first written: it gives 0.684 for the pooled AUROC of the curve classifier in A3. The value recomputed by `evaluate_all.py` is 0.690 (`results/review/evaluate_all.json`); the criterion (at most 0.60) is not met in either case.
-
+## Other checks
+- `check_blas_backend.py`: the gaitndd network cells under four OpenBLAS kernels and one or four threads.
 - `sensitivity_gait_imputation.py`: gaitpdb cells with stride-feature medians taken from the training windows only (needs the gaitpdb files) -> results/sensitivity/gait_imputation.json.
+- `run_all.py core|rest`: runs the whole pipeline in order.

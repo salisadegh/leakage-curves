@@ -1,0 +1,30 @@
+{'m': '4', 'learner': 'mlp', 'patient_rval': 0.914706, 'patient_sval': 0.833333, 'patient_infl': 0.081373, 'record_rval': 0.9371428571428572, 'record_sval': 0.8916666666666666, 'record_infl': 0.04547619047619056, 'record_rgap': 0.06285714285714288, 'record_sgap': 0.10833333333333335, 'splits_with_pair_apart': 4}
+{'m': '4', 'learner': 'logreg', 'patient_rval': 0.861765, 'patient_sval': 0.816667, 'patient_infl': 0.045098, 'record_rval': 0.9028571428571428, 'record_sval': 0.8833333333333332, 'record_infl': 0.01952380952380961, 'record_rgap': 0.08437689969604864, 'record_sgap': 0.10380952380952384, 'splits_with_pair_apart': 4}
+{'m': '4', 'learner': 'forest', 'patient_rval': 0.95, 'patient_sval': 0.936111, 'patient_infl': 0.013889, 'record_rval': 0.9514285714285714, 'record_sval': 0.9472222222222222, 'record_infl': 0.004206349206349214, 'record_rgap': 0.048571428571428585, 'record_sgap': 0.0527777777777778, 'splits_with_pair_apart': 4}
+{'m': '12', 'learner': 'mlp', 'patient_rval': 0.959223, 'patient_sval': 0.869444, 'patient_infl': 0.089779, 'record_rval': 0.9566037735849058, 'record_sval': 0.8805555555555555, 'record_infl': 0.07604821802935025, 'record_rgap': 0.04339622641509433, 'record_sgap': 0.11944444444444444, 'splits_with_pair_apart': 4}
+{'m': '12', 'learner': 'logreg', 'patient_rval': 0.940777, 'patient_sval': 0.883333, 'patient_infl': 0.057443, 'record_rval': 0.930188679245283, 'record_sval': 0.8777777777777777, 'record_infl': 0.05241090146750538, 'record_rgap': 0.030000894214432618, 'record_sgap': 0.08722222222222223, 'splits_with_pair_apart': 4}
+{'m': '12', 'learner': 'forest', 'patient_rval': 0.972816, 'patient_sval': 0.915741, 'patient_infl': 0.057075, 'record_rval': 0.9735849056603774, 'record_sval': 0.9166666666666667, 'record_infl': 0.056918238993710624, 'record_rgap': 0.022623625145309835, 'record_sgap': 0.0797619047619048, 'splits_with_pair_apart': 4}
+{'m': 'all', 'learner': 'mlp', 'patient_rval': 0.978125, 'patient_sval': 0.890556, 'patient_infl': 0.087569, 'record_rval': 0.978125, 'record_sval': 0.913888888888889, 'record_infl': 0.06423611111111105, 'record_rgap': 0.01946022727272727, 'record_sgap': 0.08461111111111114, 'splits_with_pair_apart': 4}
+{'m': 'all', 'learner': 'logreg', 'patient_rval': 0.944602, 'patient_sval': 0.893056, 'patient_infl': 0.051547, 'record_rval': 0.9446022727272728, 'record_sval': 0.8999999999999998, 'record_infl': 0.04460227272727302, 'record_rgap': 0.0042613636363636135, 'record_sgap': 0.055071428571428584, 'splits_with_pair_apart': 4}
+{'m': 'all', 'learner': 'forest', 'patient_rval': 0.978977, 'patient_sval': 0.907222, 'patient_infl': 0.071755, 'record_rval': 0.9789772727272729, 'record_sval': 0.9397222222222222, 'record_infl': 0.039255050505050626, 'record_rgap': 0.01491477272727273, 'record_sgap': 0.055277777777777794, 'splits_with_pair_apart': 4}
+{
+ "change_sval_range": [
+  -0.005555222222222378,
+  0.06666633333333316
+ ],
+ "change_infl_range": [
+  -0.03589680952380944,
+  -0.00015676100628937706
+ ],
+ "splits_with_pair_apart": [
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4
+ ]
+}

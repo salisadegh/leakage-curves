@@ -1,0 +1,10 @@
+{
+ "evaluate_all": 11.2,
+ "make_derived_tables": 0.0,
+ "evaluate_sixth": 0.6,
+ "evaluate_seventh": 0.6,
+ "evaluate_losscurves": 2.3,
+ "make_tables": 0.4,
+ "recheck_first_experiment": 40.9,
+ "sensitivity_mitdb_record_grouping": 0.7
+}

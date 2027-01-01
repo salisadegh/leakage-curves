@@ -1,0 +1,7 @@
+{'dataset': 'gaitpdb', 'record_lr1.0': 0.060200668896321065, 'record_lr0.3': 0.0, 'subject_lr1.0': 0.04849498327759197, 'subject_lr0.3': 0.0} t=50s
+{'dataset': 'gaitndd', 'record_lr1.0': 0.0, 'record_lr0.3': 0.0, 'subject_lr1.0': 0.01605351170568562, 'subject_lr0.3': 0.0} t=88s
+{'dataset': 'mitdb', 'record_lr1.0': 0.03444816053511705, 'record_lr0.3': 0.0, 'subject_lr1.0': 0.016053511705685617, 'subject_lr0.3': 0.0} t=114s
+{'dataset': 'fantasia', 'record_lr1.0': 0.0, 'record_lr0.3': 0.0, 'subject_lr1.0': 0.037123745819397994, 'subject_lr0.3': 0.0} t=187s
+{'dataset': 'nsrchf', 'record_lr1.0': 0.32341137123745817, 'record_lr0.3': 0.0, 'subject_lr1.0': 0.3193979933110368, 'subject_lr0.3': 0.0} t=625s
+{'dataset': 'ptb', 'record_lr1.0': 0.0, 'record_lr0.3': 0.0, 'subject_lr1.0': 0.0, 'subject_lr0.3': 0.0} t=787s
+{'dataset': 'eegmat', 'record_lr1.0': 0.45618729096989974, 'record_lr0.3': 0.0, 'subject_lr1.0': 0.342809364548495, 'subject_lr0.3': 0.0} t=808s

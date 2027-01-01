@@ -53,8 +53,9 @@ def main(raw, out):
             rp = (idx[i] - idx[i - 1]) / fs; rn = (idx[i + 1] - idx[i]) / fs
             X.append(np.concatenate([w, [rp, rn, rp / rn]])); y.append(1 if sym[i] == "V" else 0); sub.append(int(r))
         counts[r] = "ok"
-    X = np.array(X); y = np.array(y); sub = np.array(sub)
-    np.savez(os.path.join(out, "mitdb_beats.npz"), X=X, y=y, subj=sub)
+    X = np.array(X); y = np.array(y); record = np.array(sub)
+    sub = np.where(record == 202, 201, record)   # records 201 and 202 come from one patient
+    np.savez(os.path.join(out, "mitdb_beats.npz"), X=X, y=y, subj=sub, record=record)
     print(X.shape, "subjects", len(set(sub)), "dropped", [k for k, v in counts.items() if v == "dropped"])
 
 if __name__ == "__main__":

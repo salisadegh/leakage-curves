@@ -3,9 +3,9 @@
  "rows": [
   {
    "dataset": "gaitpdb",
-   "record_lr1.0": 0.06622073578595317,
+   "record_lr1.0": 0.060200668896321065,
    "record_lr0.3": 0.0,
-   "subject_lr1.0": 0.05150501672240802,
+   "subject_lr1.0": 0.04849498327759197,
    "subject_lr0.3": 0.0
   },
   {
@@ -19,7 +19,7 @@
    "dataset": "mitdb",
    "record_lr1.0": 0.03444816053511705,
    "record_lr0.3": 0.0,
-   "subject_lr1.0": 0.01939799331103679,
+   "subject_lr1.0": 0.016053511705685617,
    "subject_lr0.3": 0.0
   },
   {

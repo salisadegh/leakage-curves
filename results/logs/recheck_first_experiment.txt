@@ -1,0 +1,9 @@
+{
+ "inflation_difference_mean": -0.004495206823422689,
+ "inflation_difference_mean_abs": 0.028538979494270186,
+ "inflation_difference_max_abs": 0.06055806938159869,
+ "spearman_c_inflation_stored": 0.8166666666666667,
+ "spearman_c_inflation_recheck": 0.75,
+ "dominance_cells": 18,
+ "cells": 18
+}

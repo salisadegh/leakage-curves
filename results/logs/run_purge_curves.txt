@@ -1,0 +1,16 @@
+sim 0.8
+sim 0.5
+sim 0.0
+pdb record
+pdb subject
+ndd record
+ndd subject
+pdb {'record_cv': 0.9833569182389938, 'subject_cv': 0.5772128060263654, 'inflation': 0.40614411221262847, 'majority': 0.6908349026993095}
+ndd {'record_cv': 0.8238741721854306, 'subject_cv': 0.7497507477567298, 'inflation': 0.07412342442870079, 'majority': 0.7308075772681955}
+mitdb cv20 mlp {'record': 0.977840909090909, 'subject': 0.8852272727272728, 'inflation': 0.09261363636363629}
+mitdb cv20 linear {'record': 0.9409090909090909, 'subject': 0.9068181818181819, 'inflation': 0.03409090909090906}
+mitdb mlp record
+mitdb mlp subject
+mitdb linear record
+mitdb linear subject
+done 537 s

@@ -15,7 +15,7 @@ from sklearn.ensemble import RandomForestClassifier
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "code"))
 import curvehealth_first as F
-from build_gait_features import edges
+from build_gait_features import edges, EXCLUDE_PDB
 
 
 def build(raw):
@@ -25,7 +25,7 @@ def build(raw):
     W = 1000
     for f in sorted(glob.glob(os.path.join(raw, "gaitpdb", "*.txt"))):
         m = pat.match(os.path.basename(f))
-        if not m:
+        if not m or os.path.basename(f) in EXCLUDE_PDB:
             continue
         A = np.loadtxt(f)
         if A.ndim != 2 or A.shape[1] != 19 or len(A) < W:

@@ -1,0 +1,12 @@
+fantasia 4 mlp n=40/160 rho=0.595 c=0.825 infl=0.041 rgap=0.087 sgap=0.138 t=0s
+fantasia 4 logreg n=40/160 rho=0.595 c=0.825 infl=0.003 rgap=0.051 sgap=0.042 t=0s
+fantasia 12 mlp n=40/480 rho=0.543 c=0.919 infl=0.079 rgap=0.042 sgap=0.129 t=1s
+fantasia 12 logreg n=40/480 rho=0.543 c=0.919 infl=0.040 rgap=-0.001 sgap=0.031 t=1s
+fantasia all mlp n=40/4729 rho=0.578 c=0.992 infl=0.056 rgap=0.008 sgap=0.065 t=19s
+fantasia all logreg n=40/4729 rho=0.578 c=0.992 infl=0.033 rgap=0.003 sgap=0.032 t=19s
+nsrchf 4 mlp n=83/332 rho=0.435 c=0.712 infl=-0.031 rgap=0.154 sgap=0.117 t=20s
+nsrchf 4 logreg n=83/332 rho=0.435 c=0.712 infl=-0.017 rgap=0.044 sgap=0.018 t=20s
+nsrchf 12 mlp n=83/996 rho=0.468 c=0.894 infl=0.024 rgap=0.024 sgap=0.050 t=23s
+nsrchf 12 logreg n=83/996 rho=0.468 c=0.894 infl=0.013 rgap=-0.002 sgap=0.008 t=23s
+nsrchf all mlp n=83/22875 rho=0.447 c=0.994 infl=0.031 rgap=0.004 sgap=0.037 t=125s
+nsrchf all logreg n=83/22875 rho=0.447 c=0.994 infl=0.018 rgap=0.003 sgap=0.022 t=126s

@@ -1,0 +1,9 @@
+{
+ "sensitivity_mitdb_record_grouping": 20.3,
+ "sensitivity_learning_rate": 714.5,
+ "sensitivity_optimizer": 567.5,
+ "sensitivity_early_stopping": 0.6,
+ "check_training_stability": 808.3,
+ "sensitivity_gait_imputation": 65.4,
+ "run_purge_curves": 536.7
+}
